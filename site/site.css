@@ -895,3 +895,9 @@ table.data td { font-family:"Overpass Mono",ui-monospace,monospace; }
   .doc-panel { grid-template-columns:1fr; gap:18px; padding:20px; }
   .doc-panel-pdf { max-width:240px; }
 }
+
+/* ---------- Parked: shown only when the site is run locally ---------- */
+/* Hidden by default so nothing flashes before nav.js runs; nav.js sets
+   data-local-site on <html> to let it through. */
+[data-local-only] { display:none; }
+html[data-local-site] [data-local-only] { display:revert; }
